@@ -67,8 +67,6 @@
 </style>
 </head>
 <body class="font-sans antialiased text-slate-900 bg-slate-50 dark:bg-slate-900 dark:text-slate-100 flex flex-col min-h-screen">
-code
-Code
 <!-- NAVIGATION -->
 <header class="fixed w-full top-0 z-50 glass-nav transition-all duration-300">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -378,6 +376,47 @@ Code
 </section>
 
 <!-- BLOG SECTION -->
+<section id="blog" class="py-24 bg-slate-50 dark:bg-slate-900 border-t border-slate-100 dark:border-slate-700 transition-colors duration-300">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="md:flex md:items-end md:justify-between gap-10 mb-10">
+            <div>
+                <p class="text-sm font-bold text-primary-600 dark:text-primary-400 tracking-wider mb-3" data-i18n="blog.eyebrow">Insights</p>
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white" data-i18n="blog.title">Latest Insights</h2>
+                <p class="mt-4 text-lg text-slate-600 dark:text-slate-400 max-w-2xl" data-i18n="blog.subtitle">
+                    Short articles and videos on performance, focus, pressure, and well-being will be published here soon.
+                </p>
+            </div>
+            <a href="mailto:yagiz.tokel@hotmail.com?subject=Vismind%20content%20idea" class="mt-6 md:mt-0 inline-flex items-center justify-center px-5 py-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm font-bold text-slate-800 dark:text-slate-100 hover:border-primary-300 hover:text-primary-700 dark:hover:text-primary-400 transition-colors">
+                <i class="ph ph-paper-plane-tilt text-lg mr-2"></i>
+                <span data-i18n="blog.suggest">Suggest a topic</span>
+            </a>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-5">
+            <article class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl p-6 shadow-sm">
+                <div class="w-11 h-11 bg-blue-50 dark:bg-blue-900/30 rounded-xl flex items-center justify-center text-primary-600 dark:text-primary-400 mb-5">
+                    <i class="ph ph-brain text-2xl"></i>
+                </div>
+                <h3 class="font-bold text-slate-900 dark:text-white mb-2" data-i18n="blog.topic1.title">Mental performance</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="blog.topic1.desc">Practical notes on focus, confidence, pressure, and preparation.</p>
+            </article>
+            <article class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl p-6 shadow-sm">
+                <div class="w-11 h-11 bg-green-50 dark:bg-green-900/30 rounded-xl flex items-center justify-center text-green-600 dark:text-green-400 mb-5">
+                    <i class="ph ph-users-three text-2xl"></i>
+                </div>
+                <h3 class="font-bold text-slate-900 dark:text-white mb-2" data-i18n="blog.topic2.title">Athletes, teams, and families</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="blog.topic2.desc">Guidance for athletes, coaches, parents, clubs, and support staff.</p>
+            </article>
+            <article class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl p-6 shadow-sm">
+                <div class="w-11 h-11 bg-orange-50 dark:bg-orange-900/30 rounded-xl flex items-center justify-center text-orange-600 dark:text-orange-400 mb-5">
+                    <i class="ph ph-video-camera text-2xl"></i>
+                </div>
+                <h3 class="font-bold text-slate-900 dark:text-white mb-2" data-i18n="blog.topic3.title">Videos and resources</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="blog.topic3.desc">Future video explainers, short reflections, and useful resources.</p>
+            </article>
+        </div>
+    </div>
+</section>
 
 <!-- CONTACT SECTION -->
 <section id="contact" class="py-24 bg-white dark:bg-slate-800 transition-colors duration-300">
@@ -391,28 +430,39 @@ Code
 
         <div class="grid md:grid-cols-5 gap-8 bg-slate-50 dark:bg-slate-900 rounded-3xl p-8 shadow-sm border border-slate-100 dark:border-slate-700">
             
-            <!-- Form Side -->
+            <!-- Direct Contact Side -->
             <div class="md:col-span-3">
-                <form class="space-y-5" onsubmit="event.preventDefault();">
-                    <div>
-                        <label for="name" class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-1" data-i18n="contact.form.name">Name</label>
-                        <input type="text" id="name" name="name" class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary-500 focus:border-transparent outline-none transition-all" required>
+                <div class="space-y-4">
+                    <a href="https://wa.me/447467754350" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-5 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-green-300 dark:hover:border-green-500 transition-colors">
+                        <span class="w-12 h-12 rounded-xl bg-green-50 dark:bg-green-900/30 text-green-600 dark:text-green-400 flex items-center justify-center shrink-0">
+                            <i class="ph ph-whatsapp-logo text-2xl"></i>
+                        </span>
+                        <span>
+                            <span class="block font-bold text-slate-900 dark:text-white" data-i18n="contact.whatsapp.title">Message on WhatsApp</span>
+                            <span class="block text-sm text-slate-500 dark:text-slate-400" data-i18n="contact.whatsapp.desc">Fastest option for short questions and intro-call requests.</span>
+                        </span>
+                    </a>
+                    <a href="mailto:yagiz.tokel@hotmail.com" class="flex items-center gap-4 p-5 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-primary-300 dark:hover:border-primary-500 transition-colors">
+                        <span class="w-12 h-12 rounded-xl bg-blue-50 dark:bg-blue-900/30 text-primary-600 dark:text-primary-400 flex items-center justify-center shrink-0">
+                            <i class="ph ph-envelope text-2xl"></i>
+                        </span>
+                        <span>
+                            <span class="block font-bold text-slate-900 dark:text-white" data-i18n="contact.email.title">Send an email</span>
+                            <span class="block text-sm text-slate-500 dark:text-slate-400">yagiz.tokel@hotmail.com</span>
+                        </span>
+                    </a>
+                    <div class="p-5 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+                        <p class="font-bold text-slate-900 dark:text-white mb-3" data-i18n="contact.socialPrompt">You can also follow or message me on social media.</p>
+                        <div class="flex gap-3">
+                            <a href="https://www.linkedin.com/in/mehmettokel/" target="_blank" rel="noopener noreferrer" class="w-11 h-11 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 flex items-center justify-center text-slate-500 hover:text-blue-600 hover:border-blue-200 transition-all" aria-label="LinkedIn">
+                                <i class="ph ph-linkedin-logo text-xl"></i>
+                            </a>
+                            <a href="https://www.instagram.com/mehmetyagiztokel.psych/" target="_blank" rel="noopener noreferrer" class="w-11 h-11 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 flex items-center justify-center text-slate-500 hover:text-pink-600 hover:border-pink-200 transition-all" aria-label="Instagram">
+                                <i class="ph ph-instagram-logo text-xl"></i>
+                            </a>
+                        </div>
                     </div>
-                    <div>
-                        <label for="email" class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-1" data-i18n="contact.form.email">Email</label>
-                        <input type="email" id="email" name="email" class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary-500 focus:border-transparent outline-none transition-all" required>
-                    </div>
-                    <div>
-                        <label for="message" class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-1" data-i18n="contact.form.message">Message</label>
-                        <textarea id="message" name="message" rows="4" class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary-500 focus:border-transparent outline-none transition-all" required></textarea>
-                    </div>
-                    <button type="submit" class="w-full py-3 px-6 bg-primary-600 hover:bg-primary-700 text-white font-bold rounded-xl transition-all shadow-lg hover:shadow-primary-500/30" data-i18n="contact.form.submit">
-                        Send Message
-                    </button>
-                </form>
-                <p class="mt-4 text-xs text-slate-500 dark:text-slate-400 italic" data-i18n="contact.note">
-                    * Note: If the form is not active, please use the email address on the right to contact me directly.
-                </p>
+                </div>
             </div>
 
             <!-- Info Side -->
@@ -456,7 +506,7 @@ Code
     <div class="max-w-7xl mx-auto px-4 flex flex-col items-center justify-center text-center">
         <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4">Vismind Performance</h3>
         <p class="text-slate-500 dark:text-slate-500 text-sm mb-2">
-            &copy; 2025 Mehmet Yağız Tokel. All rights reserved.
+            &copy; 2026 Mehmet Yağız Tokel. All rights reserved.
         </p>
         <p class="text-slate-400 dark:text-slate-600 text-xs max-w-xl mx-auto" data-i18n="footer.disclaimer">
             Not yet HCPC-registered. Working under supervised practice as a Sport and Exercise Psychologist in Training (SEPiT) on the BASES SEPAR route.
@@ -512,9 +562,17 @@ Code
             "projects.vismind.target": "Target audience: Esports coaches, performance staff, professional teams, and esports organizations.",
             "projects.stage": "Stage: Prototyping",
             "projects.btn": "More Details Soon",
+            "blog.eyebrow": "Insights",
             "blog.title": "Latest Insights",
-            "blog.subtitle": "Thoughts on performance, mind, and sport.",
+            "blog.subtitle": "Short articles and videos on performance, focus, pressure, and well-being will be published here soon.",
+            "blog.suggest": "Suggest a topic",
             "blog.viewAll": "View all posts",
+            "blog.topic1.title": "Mental performance",
+            "blog.topic1.desc": "Practical notes on focus, confidence, pressure, and preparation.",
+            "blog.topic2.title": "Athletes, teams, and families",
+            "blog.topic2.desc": "Guidance for athletes, coaches, parents, clubs, and support staff.",
+            "blog.topic3.title": "Videos and resources",
+            "blog.topic3.desc": "Future video explainers, short reflections, and useful resources.",
             "blog.p1.title": "The Art of Focus Under Pressure",
             "blog.p1.excerpt": "How do elite athletes maintain concentration when the stakes are high? Exploring techniques to quiet the mind.",
             "blog.p1.date": "Nov 20, 2024",
@@ -527,11 +585,10 @@ Code
             "blog.readTime": "Read Article",
             "contact.title": "Get in Touch",
             "contact.subtitle": "Whether you are an athlete, parent, or organization, let's discuss how we can work together.",
-            "contact.form.name": "Name",
-            "contact.form.email": "Email",
-            "contact.form.message": "Message",
-            "contact.form.submit": "Send Message",
-            "contact.note": "* Note: If the form is not active, please use the email address on the right to contact me directly.",
+            "contact.whatsapp.title": "Message on WhatsApp",
+            "contact.whatsapp.desc": "Fastest option for short questions and intro-call requests.",
+            "contact.email.title": "Send an email",
+            "contact.socialPrompt": "You can also follow or message me on social media.",
             "contact.info.phone": "Phone",
             "contact.info.email": "Email",
             "contact.info.social": "Socials",
@@ -579,9 +636,17 @@ Code
             "projects.vismind.target": "Hedef kitle: Espor koçları, performans ekipleri, profesyonel takımlar ve espor organizasyonları.",
             "projects.stage": "Aşama: Prototipleme",
             "projects.btn": "Detaylar Yakında",
+            "blog.eyebrow": "İçerikler",
             "blog.title": "Son Yazılar",
-            "blog.subtitle": "Performans, zihin ve spor üzerine düşünceler.",
+            "blog.subtitle": "Performans, odak, baskı ve iyi oluş üzerine kısa yazılar ve videolar yakında burada yayınlanacak.",
+            "blog.suggest": "Konu öner",
             "blog.viewAll": "Tümünü gör",
+            "blog.topic1.title": "Mental performans",
+            "blog.topic1.desc": "Odak, özgüven, baskı ve hazırlık üzerine pratik notlar.",
+            "blog.topic2.title": "Sporcular, takımlar ve aileler",
+            "blog.topic2.desc": "Sporcular, antrenörler, ebeveynler, kulüpler ve destek ekipleri için rehberlik.",
+            "blog.topic3.title": "Videolar ve kaynaklar",
+            "blog.topic3.desc": "Yakında kısa açıklayıcı videolar, notlar ve faydalı kaynaklar.",
             "blog.p1.title": "Baskı Altında Odaklanma Sanatı",
             "blog.p1.excerpt": "Elit sporcular riskler yüksekken konsantrasyonlarını nasıl korurlar? Zihni sakinleştirme tekniklerini inceliyoruz.",
             "blog.p1.date": "20 Kas 2024",
@@ -594,11 +659,10 @@ Code
             "blog.readTime": "Makaleyi Oku",
             "contact.title": "İletişime Geçin",
             "contact.subtitle": "İster sporcu, ister ebeveyn, ister kurum olun; nasıl birlikte çalışabileceğimizi konuşalım.",
-            "contact.form.name": "İsim",
-            "contact.form.email": "E-posta",
-            "contact.form.message": "Mesajınız",
-            "contact.form.submit": "Mesajı Gönder",
-            "contact.note": "* Not: Form aktif değilse, lütfen sağdaki e-posta adresini kullanarak benimle doğrudan iletişime geçin.",
+            "contact.whatsapp.title": "WhatsApp üzerinden yaz",
+            "contact.whatsapp.desc": "Kısa sorular ve tanışma görüşmesi talepleri için en hızlı seçenek.",
+            "contact.email.title": "E-posta gönder",
+            "contact.socialPrompt": "Sosyal medya üzerinden de takip edebilir veya mesaj gönderebilirsin.",
             "contact.info.phone": "Telefon",
             "contact.info.email": "E-posta",
             "contact.info.social": "Sosyal Medya",
