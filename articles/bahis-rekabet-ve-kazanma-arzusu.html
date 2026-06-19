@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="tr" class="scroll-smooth">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bahis, Rekabet ve Kazanma Arzusu | Vismind Performance</title>
-    <meta name="description" content="Türk sporunda gündeme gelen bahis olaylarından yola çıkarak, bahis davranışına spor psikolojisi açısından ihtiyatlı bir bakış.">
+    <title>Betting, Competition and the Desire to Win | Vismind Performance</title>
+    <meta name="description" content="A cautious sport psychology reflection on betting behaviour, reward anticipation and competitive identity.">
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
     <script>
@@ -27,30 +27,72 @@
     </script>
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-100">
-    <header class="border-b border-slate-200 bg-white/90 backdrop-blur dark:border-slate-800 dark:bg-slate-950/90">
-        <div class="mx-auto flex max-w-4xl items-center justify-between px-4 py-5 sm:px-6 lg:px-8">
+    <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/90 backdrop-blur dark:border-slate-800 dark:bg-slate-950/90">
+        <div class="mx-auto flex max-w-4xl items-center justify-between gap-4 px-4 py-5 sm:px-6 lg:px-8">
             <a href="../index.html#blog" class="inline-flex items-center gap-2 text-sm font-bold text-slate-700 hover:text-primary-700 dark:text-slate-200 dark:hover:text-primary-100">
                 <i class="ph ph-arrow-left"></i>
                 Vismind Performance
             </a>
-            <a href="../index.html#contact" class="rounded-lg bg-primary-600 px-4 py-2 text-sm font-bold text-white transition-colors hover:bg-primary-700">
-                İletişim
-            </a>
+            <div class="flex items-center gap-2">
+                <button onclick="toggleLanguage()" class="w-16 rounded-lg border border-slate-300 px-3 py-2 text-xs font-bold text-slate-700 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800">
+                    <span id="lang-display">EN | TR</span>
+                </button>
+                <button onclick="toggleTheme()" class="rounded-lg border border-slate-300 p-2 text-slate-600 transition-colors hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800" aria-label="Toggle theme">
+                    <i class="ph ph-moon text-xl dark:hidden"></i>
+                    <i class="ph ph-sun hidden text-xl dark:block"></i>
+                </button>
+            </div>
         </div>
     </header>
 
     <main class="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
         <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900 sm:p-10">
             <div class="mb-8 flex flex-wrap items-center gap-3 text-sm text-slate-500 dark:text-slate-400">
-                <span class="rounded-full bg-primary-50 px-3 py-1 font-bold text-primary-700 dark:bg-primary-900/40 dark:text-primary-100">Spor psikolojisi</span>
-                <span>19 Haziran 2026</span>
-                <span>8 dk okuma</span>
+                <span class="rounded-full bg-primary-50 px-3 py-1 font-bold text-primary-700 dark:bg-primary-900/40 dark:text-primary-100" data-i18n="article.category">Sport psychology</span>
+                <span data-i18n="article.date">19 June 2026</span>
+                <span data-i18n="article.readTime">8 min read</span>
             </div>
 
-            <h1 class="text-3xl font-black tracking-tight text-slate-950 dark:text-white sm:text-5xl">Bahis, Rekabet ve Kazanma Arzusu</h1>
-            <p class="mt-5 text-xl leading-8 text-slate-600 dark:text-slate-300">Spor psikolojisi perspektifinden kısa ve ihtiyatlı bir değerlendirme.</p>
+            <h1 class="text-3xl font-black tracking-tight text-slate-950 dark:text-white sm:text-5xl" data-i18n="article.title">Betting, Competition and the Desire to Win</h1>
+            <p class="mt-5 text-xl leading-8 text-slate-600 dark:text-slate-300" data-i18n="article.subtitle">A short and cautious reflection from a sport psychology perspective.</p>
 
-            <div class="mt-10 space-y-7 text-lg leading-8 text-slate-700 dark:text-slate-300">
+            <div data-article-lang="en" class="mt-10 space-y-7 text-lg leading-8 text-slate-700 dark:text-slate-300">
+                <p>Recent betting-related events discussed in Turkish sport have raised a broader question for me: sport is not only about what happens on the field. It also involves pressure, identity, decision-making and the psychology of winning and losing. For people who grow up inside competitive environments, why might betting become psychologically appealing?</p>
+
+                <p>This piece is not written to discuss the legal side of any person, institution or event. It is an attempt to look at betting behaviour more carefully through a sport psychology lens. Explaining betting only as a desire to make money may be too narrow. Reward anticipation, uncertainty, the feeling of almost winning, perceived control and competitive identity may all make this behaviour more attractive for some people.</p>
+
+                <h2 class="pt-4 text-2xl font-black text-slate-950 dark:text-white">Betting may not be only about money</h2>
+                <p>When we think about betting, money is usually the first thing that comes to mind. That makes sense, because money is the visible reward. Yet psychologically, the behaviour may not always be maintained only by financial gain. The American Psychiatric Association describes gambling disorder as a pattern in which a person continues gambling despite serious negative consequences. This suggests that the behaviour can be more complex than a simple search for profit.</p>
+
+                <p>A high income, therefore, may not automatically protect someone from betting-related risk. In some cases, what strengthens the behaviour may be less about the amount of money itself and more about the anticipation of reward within uncertainty.</p>
+
+                <h2 class="pt-4 text-2xl font-black text-slate-950 dark:text-white">Why the "near-miss" matters</h2>
+                <p>One important idea in gambling psychology is the near-miss effect. A person has actually lost, but the result feels close to winning. Studies by Clark and colleagues suggest that near-miss experiences can activate brain areas related to reward and may increase motivation to continue gambling.</p>
+
+                <p>This matters because the thing that pulls a person back into betting may not only be an actual win. Feeling close to a win can also support repetition. This is not a complete cause-and-effect explanation, but it helps us understand why betting can become a powerful behavioural loop for some individuals.</p>
+
+                <h2 class="pt-4 text-2xl font-black text-slate-950 dark:text-white">Why might this feel different for people in sport?</h2>
+                <p>Professional sport is built around competition, measurement, winning, losing and performance pressure. Athletes, officials, coaches and other sport professionals are constantly close to results, probabilities and decisions. This does not mean that sport involvement causes betting behaviour. A more careful statement would be that the competitive structure of sport may overlap with the desire to win and the feeling of control that can exist in betting.</p>
+
+                <p>Research on gambling among elite athletes suggests that this group deserves careful attention. A literature review by Håkansson and colleagues highlights that gambling in athletes should not be treated only as a matter of individual willpower. Sport culture, accessibility, team environments and competitive identity may also be relevant.</p>
+
+                <h2 class="pt-4 text-2xl font-black text-slate-950 dark:text-white">Competitiveness, perceived control and risk</h2>
+                <p>Competitiveness is usually valued in sport. In some contexts, however, it may interact with risk-taking. Harris, Newby and Klein found meaningful links between facets of competitiveness, sensation seeking and gambling-related problems. This does not mean competitive people will necessarily gamble. It means competitive identity, uncertainty and reward anticipation may make betting more appealing for some people.</p>
+
+                <p>Perceived control is another important point. People inside sport may feel that they understand games, teams, performance and match dynamics better than others. This knowledge can support more informed judgments, but it may also strengthen the feeling of "I can read this." In betting, the line between real control and perceived control can become blurred.</p>
+
+                <h2 class="pt-4 text-2xl font-black text-slate-950 dark:text-white">Understanding is not normalising</h2>
+                <p>Trying to understand betting behaviour psychologically does not mean normalising it or excusing it. Especially when the credibility of sport is involved, betting cannot be seen only as an individual preference. Sport depends on fairness, trust and transparency, so betting-related behaviour can create serious individual and institutional consequences.</p>
+
+                <p>For that reason, the topic needs two perspectives. One is the ethical, disciplinary and trust-based side. The other is the need to understand the psychological mechanisms that may sit underneath the behaviour. Ignoring the second side may make it harder to understand why similar problems can repeat.</p>
+
+                <h2 class="pt-4 text-2xl font-black text-slate-950 dark:text-white">Conclusion</h2>
+                <p>Recent betting-related discussions in Turkish sport open a wider question for sport psychology. For some people, betting may not be only about making money. It may involve uncertainty, reward anticipation, near-miss experiences, competitive identity and perceived control.</p>
+
+                <p>This article is not a diagnosis, accusation or final explanation. It leaves one question open: for people who live inside competition, at what point can the desire to win stop supporting performance and begin turning into a risky behavioural loop?</p>
+            </div>
+
+            <div data-article-lang="tr" class="mt-10 hidden space-y-7 text-lg leading-8 text-slate-700 dark:text-slate-300">
                 <p>Son dönemde Türk sporunda gündeme gelen bahis olayları, sporun yalnızca saha içindeki performanstan ibaret olmadığını bir kez daha düşündürdü. Bu tartışmalar bana şu soruyu sordurdu: Sporun içinde büyüyen, rekabetle yaşayan ve kazanma-kaybetme döngüsünü mesleğinin merkezinde taşıyan insanlar için bahis neden çekici hale gelebilir?</p>
 
                 <p>Bu yazı kişi, kurum ya da olayların hukuki tarafını tartışmak için değil; bahis davranışına spor psikolojisi açısından daha dikkatli bakmak için yazıldı. Bahis davranışını yalnızca para kazanma isteğiyle açıklamak eksik kalabilir. Ödül beklentisi, belirsizlik, "neredeyse kazanma" hissi, kontrol algısı ve rekabetçi kimlik bu davranışı bazı kişiler için daha çekici hale getiriyor olabilir.</p>
@@ -87,18 +129,108 @@
             </div>
 
             <section class="mt-12 border-t border-slate-200 pt-8 dark:border-slate-800">
-                <h2 class="text-2xl font-black text-slate-950 dark:text-white">Kaynakça</h2>
+                <h2 class="text-2xl font-black text-slate-950 dark:text-white" data-i18n="sources.title">References</h2>
                 <ul class="mt-5 space-y-4 text-sm leading-6 text-slate-600 dark:text-slate-300">
-                    <li>American Psychiatric Association. Gambling Disorder. <a class="font-bold text-primary-700 hover:underline dark:text-primary-100" href="https://www.psychiatry.org/patients-families/gambling-disorder/what-is-gambling-disorder" target="_blank" rel="noopener noreferrer">Kaynağı aç</a></li>
-                    <li>Clark, L., Lawrence, A. J., Astley-Jones, F., & Gray, N. (2009). Gambling near-misses enhance motivation to gamble and recruit win-related brain circuitry. <a class="font-bold text-primary-700 hover:underline dark:text-primary-100" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2658737/" target="_blank" rel="noopener noreferrer">Kaynağı aç</a></li>
-                    <li>Chase, H. W., & Clark, L. (2010). Gambling severity predicts midbrain response to near-miss outcomes. <em>The Journal of Neuroscience</em>. <a class="font-bold text-primary-700 hover:underline dark:text-primary-100" href="https://www.jneurosci.org/content/30/18/6180.short" target="_blank" rel="noopener noreferrer">Kaynağı aç</a></li>
-                    <li>Håkansson, A., et al. (2021). Gambling and problem gambling in elite athletes: a literature review. <a class="font-bold text-primary-700 hover:underline dark:text-primary-100" href="https://pubmed.ncbi.nlm.nih.gov/34867124/" target="_blank" rel="noopener noreferrer">Kaynağı aç</a></li>
-                    <li>Håkansson, A., et al. (2018). Gambling behaviors in athletes: national team data. <a class="font-bold text-primary-700 hover:underline dark:text-primary-100" href="https://pubmed.ncbi.nlm.nih.gov/30140727/" target="_blank" rel="noopener noreferrer">Kaynağı aç</a></li>
-                    <li>Harris, N., Newby, J., & Klein, R. G. (2015). Competitiveness facets and sensation seeking as predictors of problem gambling. <a class="font-bold text-primary-700 hover:underline dark:text-primary-100" href="https://pubmed.ncbi.nlm.nih.gov/24337941/" target="_blank" rel="noopener noreferrer">Kaynağı aç</a></li>
-                    <li>Aragay, N., et al. (2021). Online sports betting: a systematic review. <em>Frontiers in Psychiatry</em>. <a class="font-bold text-primary-700 hover:underline dark:text-primary-100" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7838454/" target="_blank" rel="noopener noreferrer">Kaynağı aç</a></li>
+                    <li>American Psychiatric Association. Gambling Disorder. <a class="font-bold text-primary-700 hover:underline dark:text-primary-100" href="https://www.psychiatry.org/patients-families/gambling-disorder/what-is-gambling-disorder" target="_blank" rel="noopener noreferrer" data-i18n="sources.open">Open source</a></li>
+                    <li>Clark, L., Lawrence, A. J., Astley-Jones, F., & Gray, N. (2009). Gambling near-misses enhance motivation to gamble and recruit win-related brain circuitry. <a class="font-bold text-primary-700 hover:underline dark:text-primary-100" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2658737/" target="_blank" rel="noopener noreferrer" data-i18n="sources.open">Open source</a></li>
+                    <li>Chase, H. W., & Clark, L. (2010). Gambling severity predicts midbrain response to near-miss outcomes. <em>The Journal of Neuroscience</em>. <a class="font-bold text-primary-700 hover:underline dark:text-primary-100" href="https://www.jneurosci.org/content/30/18/6180.short" target="_blank" rel="noopener noreferrer" data-i18n="sources.open">Open source</a></li>
+                    <li>Håkansson, A., et al. (2021). Gambling and problem gambling in elite athletes: a literature review. <a class="font-bold text-primary-700 hover:underline dark:text-primary-100" href="https://pubmed.ncbi.nlm.nih.gov/34867124/" target="_blank" rel="noopener noreferrer" data-i18n="sources.open">Open source</a></li>
+                    <li>Håkansson, A., et al. (2018). Gambling behaviors in athletes: national team data. <a class="font-bold text-primary-700 hover:underline dark:text-primary-100" href="https://pubmed.ncbi.nlm.nih.gov/30140727/" target="_blank" rel="noopener noreferrer" data-i18n="sources.open">Open source</a></li>
+                    <li>Harris, N., Newby, J., & Klein, R. G. (2015). Competitiveness facets and sensation seeking as predictors of problem gambling. <a class="font-bold text-primary-700 hover:underline dark:text-primary-100" href="https://pubmed.ncbi.nlm.nih.gov/24337941/" target="_blank" rel="noopener noreferrer" data-i18n="sources.open">Open source</a></li>
+                    <li>Aragay, N., et al. (2021). Online sports betting: a systematic review. <em>Frontiers in Psychiatry</em>. <a class="font-bold text-primary-700 hover:underline dark:text-primary-100" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7838454/" target="_blank" rel="noopener noreferrer" data-i18n="sources.open">Open source</a></li>
                 </ul>
             </section>
         </article>
     </main>
+
+    <script>
+        const translations = {
+            en: {
+                "article.category": "Sport psychology",
+                "article.date": "19 June 2026",
+                "article.readTime": "8 min read",
+                "article.title": "Betting, Competition and the Desire to Win",
+                "article.subtitle": "A short and cautious reflection from a sport psychology perspective.",
+                "sources.title": "References",
+                "sources.open": "Open source"
+            },
+            tr: {
+                "article.category": "Spor psikolojisi",
+                "article.date": "19 Haziran 2026",
+                "article.readTime": "8 dk okuma",
+                "article.title": "Bahis, Rekabet ve Kazanma Arzusu",
+                "article.subtitle": "Spor psikolojisi perspektifinden kısa ve ihtiyatlı bir değerlendirme.",
+                "sources.title": "Kaynakça",
+                "sources.open": "Kaynağı aç"
+            }
+        };
+
+        const pageMeta = {
+            en: {
+                langDisplay: "EN | TR",
+                title: "Betting, Competition and the Desire to Win | Vismind Performance",
+                description: "A cautious sport psychology reflection on betting behaviour, reward anticipation and competitive identity."
+            },
+            tr: {
+                langDisplay: "TR | EN",
+                title: "Bahis, Rekabet ve Kazanma Arzusu | Vismind Performance",
+                description: "Türk sporunda gündeme gelen bahis olaylarından yola çıkarak, bahis davranışına spor psikolojisi açısından ihtiyatlı bir bakış."
+            }
+        };
+
+        let currentLang = localStorage.getItem('lang') || 'en';
+
+        document.addEventListener('DOMContentLoaded', () => {
+            applyTheme();
+            applyTranslations(currentLang);
+        });
+
+        function applyTheme() {
+            if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        }
+
+        function toggleTheme() {
+            if (document.documentElement.classList.contains('dark')) {
+                document.documentElement.classList.remove('dark');
+                localStorage.theme = 'light';
+            } else {
+                document.documentElement.classList.add('dark');
+                localStorage.theme = 'dark';
+            }
+        }
+
+        function toggleLanguage() {
+            currentLang = currentLang === 'en' ? 'tr' : 'en';
+            localStorage.setItem('lang', currentLang);
+            applyTranslations(currentLang);
+        }
+
+        function applyTranslations(lang) {
+            const safeLang = translations[lang] ? lang : 'en';
+            document.documentElement.lang = safeLang;
+            document.title = pageMeta[safeLang].title;
+            const description = document.querySelector('meta[name="description"]');
+            if (description) {
+                description.setAttribute('content', pageMeta[safeLang].description);
+            }
+
+            document.querySelectorAll('[data-i18n]').forEach((element) => {
+                const key = element.getAttribute('data-i18n');
+                if (translations[safeLang][key]) {
+                    element.textContent = translations[safeLang][key];
+                }
+            });
+
+            document.querySelectorAll('[data-article-lang]').forEach((section) => {
+                section.classList.toggle('hidden', section.getAttribute('data-article-lang') !== safeLang);
+            });
+
+            document.getElementById('lang-display').textContent = pageMeta[safeLang].langDisplay;
+        }
+    </script>
 </body>
 </html>
